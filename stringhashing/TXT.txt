@@ -1,0 +1,34 @@
+Questão - String Hashing
+Uma plataforma de streaming deseja desenvolver um sistema para identificar músicas repetidas nas playlists de seus usuários. 
+Para isso, cada música será identificada pelo seu título, e o sistema deverá verificar se uma música com o mesmo nome já foi adicionada anteriormente.
+Para organizar os títulos, será utilizada uma tabela hash, aplicando a técnica de String Hashing para transformar os nomes das músicas em posições numéricas.
+
+A tabela deverá possuir tamanho 11.
+
+Exemplo de entrada:
+Quantas musicas deseja cadastrar? 5
+
+Cadastre a musica 1
+Digite o nome da musica: Evidencias
+Musica cadastrada com sucesso!
+
+Cadastre a musica 2
+Digite o nome da musica: Leao
+Musica cadastrada com sucesso!
+
+Cadastre a musica 3
+Digite o nome da musica: Evidencias
+Esta musica ja foi cadastrada!
+
+Cadastre a musica 4
+Digite o nome da musica: AnnaJulia
+Musica cadastrada com sucesso!
+
+Cadastre a musica 5
+Digite o nome da musica: AcordaPedrinho
+Musica cadastrada com sucesso!
+
+Saída:
+===== RESULTADO =====
+Total de musicas unicas: 4
+Total de musicas repetidas: 1
