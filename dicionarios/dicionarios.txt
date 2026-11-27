@@ -1,0 +1,31 @@
+Questão – Dicionários
+Um treinador Pokémon deseja organizar as informações de seus Pokémon para analisar o desempenho de cada um de acordo com seu tipo. 
+Para isso, ele precisa desenvolver um programa que permita cadastrar os Pokémon e identificar aquele que possui o maior poder de ataque em cada categoria.
+
+Inicialmente, o programa deverá receber um número inteiro n, indicando a quantidade de Pokémon que serão cadastrados.
+
+Em seguida, para cada Pokémon, o programa deverá solicitar as seguintes informações:
+- Nome: nome do Pokémon;
+- Tipo: categoria à qual pertence;
+- Ataque: valor inteiro que representa seu poder de ataque.
+
+As informações deverão ser armazenadas em uma estrutura de dados do tipo map, utilizando o nome do Pokémon como chave e seus atributos como valor.
+Após o cadastro, o programa deverá percorrer os registros e identificar o Pokémon com o maior poder de ataque de cada categoria. 
+Ao final, deverá apresentar os resultados organizados por tipo, informando o nome do Pokémon e seu respectivo valor de ataque.
+
+Exemplo de entrada:
+6
+Charmander Fogo 83
+Vulpix Fogo 72
+Squirtle Agua 87
+Gyarados Agua 95
+Bulbasaur Planta 78
+Venusaur Planta 90
+
+Saída:
+Maior ataque por categoria:
+
+Agua: Gyarados - Ataque: 95
+Fogo: Charmander - Ataque: 83
+Planta: Venusaur - Ataque: 90
+
