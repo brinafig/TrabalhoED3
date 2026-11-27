@@ -1,0 +1,29 @@
+Questão 1 – Busca Sequencial
+Em uma festa, o porteiro possui uma lista com os nomes dos convidados, sem nenhuma ordem específica. Para liberar a entrada de cada pessoa, ele precisa verificar se o nome dela está na lista.
+Para ajudá-lo, desenvolva um programa que faça uma busca sequencial, percorrendo a lista do início ao fim até encontrar o nome desejado.
+ 
+O programa deverá armazenar a lista de convidados em um vetor e, em seguida, solicitar o nome da pessoa que deseja entrar.
+Ao final, o programa deverá informar se o convidado está na lista, em qual posição ele foi encontrado e quantas comparações foram necessárias.
+ 
+Lista de convidados:
+Ana, Amanda, Bianca, Sabrina, João, Felipe, Pedro, Henrique
+ 
+Exemplo de entrada:
+Bianca
+ 
+Saída:
+Pode entrar, Carla! Posição 2 da lista, 3 comparações.
+ 
+Exemplo de entrada:
+Gabriel
+ 
+Saída:
+Gabriel não está na lista. 8 comparações.
+
+Parte 2 (previsão do tempo):
+O programa também deverá percorrer um vetor com a quantidade de chuva (em mm) de cada dia da semana, de domingo a sábado, e informar o primeiro dia em que choveu.
+ 
+Vetor de chuva: 0, 0, 0, 12, 5, 0, 30
+ 
+Saída:
+Leve o guarda-chuva! Primeira chuva: Quarta (12 mm)
