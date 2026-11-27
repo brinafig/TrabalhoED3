@@ -1,0 +1,22 @@
+Questão 4 – Busca por Interpolação
+Um show vendeu 1000 ingressos, numerados em ordem crescente de 5 em 5, começando em 5000 (5000, 5005, 5010, ...). Na entrada, é preciso conferir se o número do ingresso apresentado é válido.
+Para isso, o programa deverá utilizar a busca por interpolação, que, em vez de olhar sempre o meio, estima a posição do valor com a fórmula:
+ 
+pos = inicio + (alvo - v[inicio]) * (fim - inicio) / (v[fim] - v[inicio])
+ 
+Para comparar, o programa também deverá fazer a busca binária comum e mostrar quantos passos cada uma precisou.
+ 
+Exemplo de entrada:
+9000
+ 
+Saída:
+Ingresso válido! Posição 800
+Passos -> Interpolação: 1 | Binária: 10
+ 
+Parte 2 (quando a interpolação sofre):
+O programa também deverá buscar o valor 2^25 (33554432) em um vetor com as 30 primeiras potências de 2 (1, 2, 4, 8, 16, ...), cujos valores crescem de forma muito desigual, e comparar novamente os passos das duas buscas.
+ 
+Saída:
+Procurando 33554432:
+Passos -> Interpolação: 19 | Binária: 5
+Aqui a binária ganha, porque o 'chute' da interpolação erra feio!

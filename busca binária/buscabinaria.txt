@@ -1,0 +1,25 @@
+Questão 3 – Busca Binária
+Uma loja organizou os preços de seus produtos em ordem crescente em uma prateleira. Para descobrir se existe algum produto com determinado preço, o programa deverá utilizar a busca binária, que sempre olha o elemento do meio e descarta a metade onde o preço não pode estar.
+ 
+Preços: 5, 9, 12, 18, 25, 30, 42, 55, 70, 99, 120, 150
+ 
+O programa deverá solicitar o preço procurado e informar se existe um produto com esse valor, a posição dele e quantos passos foram necessários.
+ 
+Exemplo de entrada:
+42
+ 
+Saída:
+Tem um produto de R$ 42 na posição 6 (3 passos)
+ 
+Parte 2 (jogo de adivinhação):
+O programa também deverá adivinhar um número de 1 a 100 que o usuário pensou, usando a busca binária. A cada tentativa, o computador chuta o valor do meio do intervalo e o usuário responde:
+'<' se o número dele é menor, '>' se é maior ou '=' se o computador acertou.
+ 
+Exemplo (usuário pensou no número 68):
+Tentativa 1: é 50? >
+Tentativa 2: é 75? <
+Tentativa 3: é 62? >
+Tentativa 4: é 68? =
+ 
+Saída:
+Acertei em 4 tentativas!
