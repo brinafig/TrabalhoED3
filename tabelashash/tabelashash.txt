@@ -1,0 +1,38 @@
+Questão - Tabelas Hash
+Uma plataforma de streaming está desenvolvendo um sistema para organizar as playlists de seus usuários. 
+Durante a criação de uma playlist, é possível que uma mesma música seja adicionada mais de uma vez, causando repetições indesejadas.
+Para solucionar esse problema, você deverá desenvolver um programa que utilize uma tabela hash para identificar músicas duplicadas.
+Cada música possui um código identificador inteiro e único. O programa deverá utilizar esse código como chave de busca na tabela hash.
+
+A tabela deverá possuir tamanho 11, e a função hash utilizada será:
+\[
+h(chave) = chave \bmod 11
+\]
+
+Exemplo de entrada: 
+Quantas musicas deseja cadastrar? 5
+
+Cadastre a musica 1
+Digite o codigo da musica: 15
+Musica cadastrada com sucesso!
+
+Cadastre a musica 2
+Digite o codigo da musica: 26
+Musica cadastrada com sucesso!
+
+Cadastre a musica 3
+Digite o codigo da musica: 37
+Musica cadastrada com sucesso!
+
+Cadastre a musica 4
+Digite o codigo da musica: 15
+Esta musica ja foi cadastrada!
+
+Cadastre a musica 5
+Digite o codigo da musica: 8
+Musica cadastrada com sucesso!
+
+Saída:
+===== RESULTADO =====
+Total de musicas unicas: 4
+Total de musicas repetidas: 1
